@@ -1,0 +1,8 @@
+## RewriteEngine On
+## RewriteCond %{HTTP_HOST} ^(www\.)?primatabesibioenergy\.space$ [NC]
+## RewriteRule ^(.*)$ https://primatabesibioenergy.com/$1 [R=301,L]
+RedirectMatch ^/$ /web/index.html
+
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^primatabesibioenergy\.space [NC]
+RewriteRule ^(.*)$ http://primatabesibioenergy.com/$1 [L,R=301]

@@ -1,0 +1,57 @@
+[27-Apr-2025 17:08:39 UTC] PHP Warning:  require_once(C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php): Failed to open stream: No such file or directory in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 17:08:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/primatab/public_html/web/php/contactform-process.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 17:08:53 UTC] PHP Warning:  require_once(C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php): Failed to open stream: No such file or directory in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 17:08:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/primatab/public_html/web/php/contactform-process.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 17:08:58 UTC] PHP Warning:  require_once(C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php): Failed to open stream: No such file or directory in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 17:08:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/primatab/public_html/web/php/contactform-process.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 17:11:21 UTC] PHP Warning:  require_once(C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php): Failed to open stream: No such file or directory in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 17:11:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/primatab/public_html/web/php/contactform-process.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 18:02:07 UTC] PHP Warning:  require_once(C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php): Failed to open stream: No such file or directory in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[27-Apr-2025 18:02:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/primatab/public_html/web/php/contactform-process.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[22-May-2025 08:31:23 UTC] PHP Warning:  require_once(C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php): Failed to open stream: No such file or directory in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[22-May-2025 08:31:23 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:/xampp/htdocs/PRIMATA BESI BIOENERGY/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/primatab/public_html/web/php/contactform-process.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[22-May-2025 09:34:00 UTC] PHP Warning:  require_once(/home/primatab/public_html/web/php/vendor/autoload.php): Failed to open stream: No such file or directory in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[22-May-2025 09:34:00 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/primatab/public_html/web/php/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/primatab/public_html/web/php/contactform-process.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/primatab/public_html/web/php/contactform-process.php on line 7
+[22-May-2025 09:38:41 UTC] PHP Warning:  require_once(/home/primatab/public_html/web/php/vendor/autoload.php): Failed to open stream: No such file or directory in /home/primatab/public_html/web/php/contactform-process.php on line 12
+[22-May-2025 09:38:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/primatab/public_html/web/php/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/primatab/public_html/web/php/contactform-process.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/primatab/public_html/web/php/contactform-process.php on line 12
+[22-May-2025 12:29:08 UTC] PHP Warning:  Undefined array key "g-recaptcha-response" in /home/primatab/public_html/web/php/contactform-process.php on line 15
+[22-May-2025 12:29:08 UTC] PHP Warning:  file_get_contents(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in /home/primatab/public_html/web/php/contactform-process.php on line 18
+[22-May-2025 12:29:08 UTC] PHP Warning:  file_get_contents(https://www.google.com/recaptcha/api/siteverify?secret=6LebDkUrAAAAAADv4eLo8sMOPuqVVeTn-bwYiKBD&amp;response=): Failed to open stream: no suitable wrapper could be found in /home/primatab/public_html/web/php/contactform-process.php on line 18
+[22-May-2025 12:29:08 UTC] PHP Warning:  Attempt to read property "success" on null in /home/primatab/public_html/web/php/contactform-process.php on line 21
+[22-May-2025 12:29:54 UTC] PHP Warning:  Undefined array key "g-recaptcha-response" in /home/primatab/public_html/web/php/contactform-process.php on line 15
+[22-May-2025 12:29:54 UTC] PHP Warning:  file_get_contents(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in /home/primatab/public_html/web/php/contactform-process.php on line 18
+[22-May-2025 12:29:54 UTC] PHP Warning:  file_get_contents(https://www.google.com/recaptcha/api/siteverify?secret=6LebDkUrAAAAAADv4eLo8sMOPuqVVeTn-bwYiKBD&amp;response=): Failed to open stream: no suitable wrapper could be found in /home/primatab/public_html/web/php/contactform-process.php on line 18
+[22-May-2025 12:29:54 UTC] PHP Warning:  Attempt to read property "success" on null in /home/primatab/public_html/web/php/contactform-process.php on line 21
+[22-May-2025 12:30:14 UTC] PHP Warning:  Undefined array key "g-recaptcha-response" in /home/primatab/public_html/web/php/contactform-process.php on line 15
+[22-May-2025 12:30:14 UTC] PHP Warning:  file_get_contents(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in /home/primatab/public_html/web/php/contactform-process.php on line 18
+[22-May-2025 12:30:14 UTC] PHP Warning:  file_get_contents(https://www.google.com/recaptcha/api/siteverify?secret=6LebDkUrAAAAAADv4eLo8sMOPuqVVeTn-bwYiKBD&amp;response=): Failed to open stream: no suitable wrapper could be found in /home/primatab/public_html/web/php/contactform-process.php on line 18
+[22-May-2025 12:30:14 UTC] PHP Warning:  Attempt to read property "success" on null in /home/primatab/public_html/web/php/contactform-process.php on line 21
+[22-May-2025 12:31:38 UTC] PHP Warning:  Undefined array key "g-recaptcha-response" in /home/primatab/public_html/web/php/contactform-process.php on line 20
+[22-May-2025 12:31:38 UTC] PHP Warning:  file_get_contents(): https:// wrapper is disabled in the server configuration by allow_url_fopen=0 in /home/primatab/public_html/web/php/contactform-process.php on line 23
+[22-May-2025 12:31:38 UTC] PHP Warning:  file_get_contents(https://www.google.com/recaptcha/api/siteverify?secret=6LebDkUrAAAAAADv4eLo8sMOPuqVVeTn-bwYiKBD&amp;response=): Failed to open stream: no suitable wrapper could be found in /home/primatab/public_html/web/php/contactform-process.php on line 23
+[22-May-2025 12:31:38 UTC] PHP Warning:  Attempt to read property "success" on null in /home/primatab/public_html/web/php/contactform-process.php on line 26
+[22-May-2025 12:36:27 UTC] PHP Warning:  Undefined array key "g-recaptcha-response" in /home/primatab/public_html/web/php/contactform-process.php on line 20

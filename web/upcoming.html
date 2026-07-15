@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Halaman Sedang Dalam Pengembangan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      color: #1f2937;
+    }
+
+    .container {
+      max-width: 600px;
+      padding: 40px;
+      background-color: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      color: #111827;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #4b5563;
+      margin-bottom: 30px;
+    }
+
+    .coming-icon {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      color: #6366f1;
+    }
+
+    .dropdown {
+      margin-top: 30px;
+    }
+
+    footer {
+      font-size: 0.9rem;
+      color: #9ca3af;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="coming-icon">🚧</div>
+    <h1>We will be coming to your city soon</h1>
+    <p>Kami sedang bekerja keras untuk menghadirkan pelayanan terbaik untuk Anda.</p>
+
+    <div class="dropdown">
+      <!-- <p><strong>Kembali ke:</strong></p> -->
+      <button class="btn btn-outline-primary dropdown-toggle" type="button" id="dropdownArea" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        KEMBALI:
+      </button>
+      <div class="dropdown-menu" aria-labelledby="dropdownArea">
+        <a class="dropdown-item" href="index.html">HOME</a>
+        <div class="dropdown-divider"></div>
+        <a class="dropdown-item" href="bali.html">PRIMATA BESI BIOENERGY BALI</a>
+        <div class="dropdown-divider"></div>
+        <a class="dropdown-item" href="binjai.html">PRIMATA BESI BIOENERGY BINJAI</a>
+        <div class="dropdown-divider"></div>
+        <a class="dropdown-item" href="betuah.html">PRIMATA BESI BIOENERGY BETUAH</a>
+        <div class="dropdown-divider"></div>
+        <a class="dropdown-item" href="borneo.html">PRIMATA BESI BIOENERGY BORNEO</a>
+      </div>
+    </div>
+
+    <footer>© 2025 Situs Kamu. Semua hak dilindungi.</footer>
+  </div>
+
+  <!-- Wajib: jQuery + Popper + Bootstrap JS (urutan penting) -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
